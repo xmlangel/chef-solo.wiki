@@ -14,6 +14,7 @@ apt-get install -y --no-install-recommends libgecode-dev
 rm -rf /var/cache/apt/archives/* /var/lib/apt/lists/*
 curl -L https://www.opscode.com/chef/install.sh | bash &&     echo 'gem: --no-ri --no-rdoc' > ~/.gemrc
 USE_SYSTEM_GECODE=1 /opt/chef/embedded/bin/gem install berkshelf
+USE_SYSTEM_GECODE=1 /opt/chef/embedded/bin/gem install knife-solo
 rm -rf /tmp/* /var/tmp/*
 knife configure
 chef-solo
