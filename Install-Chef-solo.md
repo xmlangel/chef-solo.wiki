@@ -16,6 +16,7 @@ curl -L https://www.opscode.com/chef/install.sh | bash &&     echo 'gem: --no-ri
 USE_SYSTEM_GECODE=1 /opt/chef/embedded/bin/gem install berkshelf
 USE_SYSTEM_GECODE=1 /opt/chef/embedded/bin/gem install knife-solo
 USE_SYSTEM_GECODE=1 /opt/chef/embedded/bin/gem install knife-solo_data_bag
+USE_SYSTEM_GECODE=1 /opt/chef/embedded/bin/gem install berkshelf --no-ri --no-rdoc
 rm -rf /tmp/* /var/tmp/*
 knife configure
 chef-solo
