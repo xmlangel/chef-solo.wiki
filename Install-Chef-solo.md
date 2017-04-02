@@ -39,6 +39,7 @@ apt-get -qq update && \
 #chef
 ```
 curl -L https://www.opscode.com/chef/install.sh | bash &&     echo 'gem: --no-ri --no-rdoc' > ~/.gemrc
+gem install bundler
 gem install berkshelf
 gem install knife-solo
 gem install knife-solo_data_bag
